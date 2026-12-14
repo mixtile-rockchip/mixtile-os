@@ -3,3 +3,4 @@
 #
 0001-arm64-dts-rockchip-add-core3588e-v2.patch
 0002-arm64-dts-rockchip-add-core3588e-imx415-overlays.patch
+0003-drm-rockchip-vop2-pin-edp-dclk.patch
